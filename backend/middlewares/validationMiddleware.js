@@ -12,6 +12,7 @@ const validateRequest = (schema) => {
       }
       next();
     } catch (error) {
+      logger.error("validationerror:", error);
       return next(error);
     }
   };

@@ -1,0 +1,1611 @@
+{"level":"error","message":"Failed to start Server: Cannot create property 'Symbol(level)' on string 'Database conected succesfully.'","stack":"TypeError: Cannot create property 'Symbol(level)' on string 'Database conected succesfully.'\n    at DerivedLogger.log (D:\\e-commerce\\backend\\node_modules\\winston\\lib\\winston\\logger.js:237:20)\n    at startServer (file:///D:/e-commerce/backend/index.js:19:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-04-19T07:41:18.706Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T07:56:04.266Z"}
+{"level":"error","message":"Failed to start Server: Cannot create property 'Symbol(level)' on string 'Tables synced successfully.'","stack":"TypeError: Cannot create property 'Symbol(level)' on string 'Tables synced successfully.'\n    at DerivedLogger.log (D:\\e-commerce\\backend\\node_modules\\winston\\lib\\winston\\logger.js:237:20)\n    at startServer (file:///D:/e-commerce/backend/index.js:20:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-04-19T07:56:04.268Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T07:56:08.952Z"}
+{"level":"error","message":"Failed to start Server: logger.inf is not a function","stack":"TypeError: logger.inf is not a function\n    at startServer (file:///D:/e-commerce/backend/index.js:20:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)","timestamp":"2026-04-19T07:56:08.954Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T07:56:10.577Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T07:56:45.287Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T07:56:45.288Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T07:56:45.291Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T07:59:31.134Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T07:59:31.135Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T07:59:31.137Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T07:59:34.542Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T07:59:34.543Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T07:59:34.545Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T07:59:37.295Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T07:59:37.296Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T07:59:37.298Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T07:59:38.462Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T07:59:38.463Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T07:59:38.465Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T07:59:41.168Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T07:59:41.169Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T07:59:41.171Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T07:59:48.892Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T07:59:48.893Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T07:59:48.896Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T07:59:53.515Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T07:59:53.516Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T07:59:53.519Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T07:59:55.812Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T07:59:55.813Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T07:59:55.816Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T07:59:59.826Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T07:59:59.827Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T07:59:59.830Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:00:04.120Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:00:04.121Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:00:04.124Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:29:04.807Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:29:04.813Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:29:04.818Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:29:05.394Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:29:05.395Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:29:05.397Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:29:11.178Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:29:11.179Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:29:11.182Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:29:12.996Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:29:12.998Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:29:13.000Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:29:14.487Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:29:14.488Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:29:14.490Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:29:34.786Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:29:34.787Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:29:34.790Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:29:38.163Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:29:38.164Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:29:38.167Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:29:42.137Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:29:42.138Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:29:42.141Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:29:44.249Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:29:44.250Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:29:44.252Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:29:52.102Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:29:52.103Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:29:52.105Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:29:56.797Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:29:56.798Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:29:56.801Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:30:00.601Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:30:00.602Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:30:00.605Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:30:07.810Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:30:07.812Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:30:07.816Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:30:11.340Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:30:11.341Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:30:11.343Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:30:15.397Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:30:15.398Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:30:15.402Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:30:16.775Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:30:16.776Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:30:16.778Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:30:19.267Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:30:19.268Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:30:19.271Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:30:20.656Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:30:20.657Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:30:20.660Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:30:22.118Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:30:22.119Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:30:22.122Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:30:23.378Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:30:23.379Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:30:23.382Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:30:24.807Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:30:24.808Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:30:24.811Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:30:27.210Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:30:27.211Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:30:27.214Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:30:29.374Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:30:29.375Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:30:29.377Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:38:32.756Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:38:32.757Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:38:32.761Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:38:35.964Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:38:35.965Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:38:35.968Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:38:37.692Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:38:37.693Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:38:37.696Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:38:38.915Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:38:38.916Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:38:38.919Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:40:55.149Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:40:55.150Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:40:55.154Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:40:57.990Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:40:57.991Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:40:57.993Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:41:01.668Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:41:01.669Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:41:01.673Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:41:06.230Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:41:06.231Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:41:06.234Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:41:09.229Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:41:09.230Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:41:09.233Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:41:11.693Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:41:11.695Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:41:11.697Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:41:13.691Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:41:13.692Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:41:13.694Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:41:16.096Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:41:16.097Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:41:16.100Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:41:19.318Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:41:19.320Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:41:19.322Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:41:20.404Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:41:20.405Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:41:20.408Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:41:21.954Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:41:21.955Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:41:21.958Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:41:23.958Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:41:23.959Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:41:23.961Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:41:25.867Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:41:25.869Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:41:25.871Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:41:28.982Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:41:28.984Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:41:28.986Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:41:31.377Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:41:31.378Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:41:31.381Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:41:33.034Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:41:33.035Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:41:33.037Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:41:34.818Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:41:34.820Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:41:34.824Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:41:37.074Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:41:37.075Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:41:37.078Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:41:41.306Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:41:41.307Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:41:41.309Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:41:45.667Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:41:45.668Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:41:45.671Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:41:46.855Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:41:46.856Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:41:46.860Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:41:48.517Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:41:48.518Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:41:48.521Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:41:52.990Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:41:52.991Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:41:52.994Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:41:58.822Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:41:58.823Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:41:58.826Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:42:01.330Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:42:01.331Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:42:01.334Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:42:02.568Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:42:02.569Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:42:02.572Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:42:07.235Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:42:07.236Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:42:07.238Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:42:08.602Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:42:08.603Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:42:08.605Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:42:13.658Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:42:13.659Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:42:13.663Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:42:15.820Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:42:15.822Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:42:15.825Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:42:19.496Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:42:19.497Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:42:19.499Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:42:58.258Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:42:58.260Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:42:58.262Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:43:00.063Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:43:00.064Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:43:00.066Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:43:02.957Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:43:02.958Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:43:02.960Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:43:04.305Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:43:04.306Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:43:04.308Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:43:06.407Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:43:06.408Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:43:06.410Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:43:10.468Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:43:10.469Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:43:10.471Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:43:13.858Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:43:13.859Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:43:13.862Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:43:15.040Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:43:15.042Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:43:15.044Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:43:17.255Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:43:17.256Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:43:17.258Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:43:22.792Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:43:22.793Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:43:22.797Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:43:25.016Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:43:25.018Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:43:25.022Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:43:26.096Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:43:26.097Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:43:26.101Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:43:27.389Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:43:27.390Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:43:27.393Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:43:31.769Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:43:31.770Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:43:31.773Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:43:37.502Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:43:37.503Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:43:37.506Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:43:41.227Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:43:41.228Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:43:41.230Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:43:43.116Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:43:43.117Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:43:43.120Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:43:47.724Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:43:47.725Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:43:47.728Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:43:48.868Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:43:48.869Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:43:48.872Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:43:55.723Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:43:55.724Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:43:55.726Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:43:58.060Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:43:58.061Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:43:58.064Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:44:01.281Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:44:01.283Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:44:01.286Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:44:04.837Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:44:04.838Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:44:04.841Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:51:10.711Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:51:10.713Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:51:10.717Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:51:20.444Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:51:20.445Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:51:20.447Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:54:22.685Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:54:22.686Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:54:22.688Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:54:25.873Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:54:25.874Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:54:25.877Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:54:51.833Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:54:51.834Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:54:51.837Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:55:03.694Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:55:03.695Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:55:03.699Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:55:06.704Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:55:06.704Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:55:06.707Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:55:09.315Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:55:09.316Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:55:09.319Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:55:15.772Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:55:15.773Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:55:15.776Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:55:18.502Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:55:18.504Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:55:18.507Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:55:42.937Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:55:42.938Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:55:42.940Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:55:44.352Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:55:44.353Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:55:44.356Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:55:49.668Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:55:49.669Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:55:49.671Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:55:52.724Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:55:52.725Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:55:52.727Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:55:57.280Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:55:57.281Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:55:57.285Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:55:58.482Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:55:58.483Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:55:58.486Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:56:00.088Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:56:00.089Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:56:00.092Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:56:02.776Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:56:02.777Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:56:02.780Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:56:05.693Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:56:05.694Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:56:05.697Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:56:07.795Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:56:07.797Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:56:07.799Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:56:14.315Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:56:14.316Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:56:14.318Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:56:16.285Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:56:16.286Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:56:16.289Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:56:17.618Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:56:17.619Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:56:17.622Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:56:21.059Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:56:21.061Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:56:21.063Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:56:26.257Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:56:26.258Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:56:26.262Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:56:29.472Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:56:29.473Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:56:29.476Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:56:30.755Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:56:30.756Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:56:30.759Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:56:34.058Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:56:34.059Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:56:34.062Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:56:43.843Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:56:43.845Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:56:43.847Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:56:45.799Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:56:45.800Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:56:45.803Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:56:47.115Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:56:47.116Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:56:47.118Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:56:48.459Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:56:48.461Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:56:48.463Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:56:55.628Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:56:55.630Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:56:55.634Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:56:58.198Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:56:58.199Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:56:58.201Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:57:02.412Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:57:02.413Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:57:02.416Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:57:09.036Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:57:09.037Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:57:09.041Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:57:12.225Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:57:12.226Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:57:12.230Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:57:13.452Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:57:13.453Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:57:13.456Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:57:19.972Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:57:19.974Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:57:19.976Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:57:23.413Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:57:23.415Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:57:23.417Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:57:32.403Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:57:32.404Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:57:32.406Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:57:34.169Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:57:34.170Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:57:34.172Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:57:35.710Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:57:35.711Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:57:35.714Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:57:36.856Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:57:36.857Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:57:36.861Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:57:39.523Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:57:39.524Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:57:39.526Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:57:40.595Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:57:40.596Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:57:40.599Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:57:42.321Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:57:42.322Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:57:42.324Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:57:47.641Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:57:47.642Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:57:47.645Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:57:50.666Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:57:50.667Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:57:50.670Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:57:52.686Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:57:52.687Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:57:52.689Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:57:53.982Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:57:53.984Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:57:53.987Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:57:55.079Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:57:55.080Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:57:55.082Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:58:23.795Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:58:23.798Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:58:23.801Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:58:29.728Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:58:29.730Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:58:29.732Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:58:33.418Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:58:33.419Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:58:33.421Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:58:35.163Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:58:35.164Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:58:35.167Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:58:38.582Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:58:38.583Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:58:38.585Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:58:41.715Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:58:41.717Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:58:41.720Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:58:43.191Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:58:43.192Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:58:43.195Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:58:49.438Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:58:49.439Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:58:49.441Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:58:52.244Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:58:52.245Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:58:52.248Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:58:53.801Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:58:53.802Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:58:53.804Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:59:00.284Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:59:00.285Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:59:00.289Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:59:02.381Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:59:02.383Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:59:02.385Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:59:08.422Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:59:08.423Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:59:08.426Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:59:09.897Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:59:09.898Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:59:09.901Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:59:11.437Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:59:11.438Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:59:11.440Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:59:21.563Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:59:21.564Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:59:21.566Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:59:26.698Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:59:26.699Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:59:26.701Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:59:32.140Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:59:32.141Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:59:32.144Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:59:33.379Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:59:33.381Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:59:33.385Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:59:35.276Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:59:35.278Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:59:35.281Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:59:37.440Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:59:37.441Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:59:37.444Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:59:46.720Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:59:46.721Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:59:46.723Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T08:59:53.378Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T08:59:53.379Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T08:59:53.382Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:00:15.988Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:00:15.989Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:00:15.992Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:00:18.195Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:00:18.196Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:00:18.199Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:00:19.364Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:00:19.366Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:00:19.368Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:00:21.960Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:00:21.961Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:00:21.963Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:00:29.660Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:00:29.661Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:00:29.664Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:00:30.772Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:00:30.773Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:00:30.777Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:00:32.760Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:00:32.761Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:00:32.764Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:00:34.421Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:00:34.423Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:00:34.425Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:00:39.327Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:00:39.328Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:00:39.331Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:00:41.526Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:00:41.527Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:00:41.529Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:00:46.313Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:00:46.314Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:00:46.316Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:00:49.858Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:00:49.859Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:00:49.861Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:02:40.415Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:02:40.416Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:02:40.419Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:02:45.317Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:02:45.318Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:02:45.321Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:02:46.614Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:02:46.615Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:02:46.618Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:02:51.131Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:02:51.133Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:02:51.135Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:02:53.599Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:02:53.601Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:02:53.603Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:02:56.203Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:02:56.204Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:02:56.207Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:02:57.964Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:02:57.966Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:02:57.969Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:03:00.084Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:03:00.085Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:03:00.087Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:03:03.899Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:03:03.900Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:03:03.903Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:03:08.136Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:03:08.137Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:03:08.140Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:03:11.558Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:03:11.559Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:03:11.561Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:03:18.503Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:03:18.505Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:03:18.507Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:03:21.583Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:03:21.584Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:03:21.586Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:03:25.078Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:03:25.079Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:03:25.081Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:04:07.702Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:04:07.703Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:04:07.706Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:04:10.642Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:04:10.643Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:04:10.645Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:04:11.800Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:04:11.802Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:04:11.805Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:04:14.741Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:04:14.742Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:04:14.744Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:04:16.348Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:04:16.349Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:04:16.352Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:04:17.403Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:04:17.404Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:04:17.407Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:04:20.016Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:04:20.017Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:04:20.020Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:04:22.224Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:04:22.225Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:04:22.228Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:04:24.357Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:04:24.358Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:04:24.361Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:04:25.638Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:04:25.639Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:04:25.642Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:04:33.073Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:04:33.074Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:04:33.076Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:04:34.277Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:04:34.278Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:04:34.281Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:04:37.885Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:04:37.886Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:04:37.889Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:04:41.559Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:04:41.561Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:04:41.563Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:04:42.761Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:04:42.762Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:04:42.764Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:04:51.197Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:04:51.198Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:04:51.201Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:04:52.909Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:04:52.910Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:04:52.913Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:04:53.727Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:04:53.728Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:04:53.731Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:07:00.460Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:07:00.461Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:07:00.464Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:07:03.295Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:07:03.298Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:07:03.303Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:07:04.695Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:07:04.696Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:07:04.699Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:07:08.629Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:07:08.630Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:07:08.633Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:07:12.177Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:07:12.179Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:07:12.182Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:07:13.993Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:07:13.994Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:07:13.996Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:07:16.107Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:07:16.108Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:07:16.111Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:07:17.604Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:07:17.605Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:07:17.607Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:07:20.722Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:07:20.724Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:07:20.727Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:07:22.537Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:07:22.538Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:07:22.540Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:07:25.274Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:07:25.275Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:07:25.278Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:08:53.314Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:08:53.315Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:08:53.318Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:08:58.157Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:08:58.158Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:08:58.163Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:09:01.528Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:09:01.530Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:09:01.536Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:09:06.270Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:09:06.271Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:09:06.275Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:09:08.831Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:09:08.833Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:09:08.835Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:09:10.122Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:09:10.124Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:09:10.126Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:09:11.630Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:09:11.631Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:09:11.636Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:09:13.310Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:09:13.311Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:09:13.313Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:09:22.844Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:09:22.845Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:09:22.848Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:09:25.698Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:09:25.699Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:09:25.702Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:09:27.150Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:09:27.151Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:09:27.154Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:09:28.408Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:09:28.410Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:09:28.412Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:09:31.162Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:09:31.163Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:09:31.166Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:10:03.575Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:10:03.576Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:10:03.579Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:10:23.801Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:10:23.802Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:10:23.805Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:10:25.003Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:10:25.005Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:10:25.007Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:10:26.567Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:10:26.569Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:10:26.572Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:10:30.544Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:10:30.545Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:10:30.548Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:10:31.962Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:10:31.963Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:10:31.965Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:10:35.099Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:10:35.100Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:10:35.102Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:10:36.468Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:10:36.469Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:10:36.472Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:10:40.216Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:10:40.217Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:10:40.219Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:10:44.440Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:10:44.442Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:10:44.445Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:10:46.457Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:10:46.458Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:10:46.462Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:10:47.577Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:10:47.578Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:10:47.581Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:10:51.619Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:10:51.620Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:10:51.622Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:10:53.280Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:10:53.282Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:10:53.284Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:10:54.542Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:10:54.543Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:10:54.546Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:11:11.336Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:11:11.338Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:11:11.340Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:11:14.977Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:11:14.978Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:11:14.980Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:11:17.558Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:11:17.560Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:11:17.562Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:11:19.394Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:11:19.395Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:11:19.397Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:11:22.910Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:11:22.911Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:11:22.914Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:11:25.134Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:11:25.136Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:11:25.138Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:11:26.520Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:11:26.521Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:11:26.524Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:11:27.748Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:11:27.749Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:11:27.751Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:12:41.171Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:12:41.172Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:12:41.174Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:12:43.451Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:12:43.452Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:12:43.455Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:13:18.086Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:13:18.087Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:13:18.090Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:13:30.910Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:13:30.911Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:13:30.913Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:13:32.104Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:13:32.106Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:13:32.108Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:13:33.606Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:13:33.607Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:13:33.610Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:13:35.293Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:13:35.294Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:13:35.297Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:14:01.779Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:14:01.780Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:14:01.782Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:14:02.932Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:14:02.933Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:14:02.935Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:14:06.559Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:14:06.560Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:14:06.563Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:14:09.563Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:14:09.564Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:14:09.567Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:14:13.337Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:14:13.337Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:14:13.340Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:14:15.029Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:14:15.030Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:14:15.032Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:14:19.380Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:14:19.381Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:14:19.384Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:14:22.191Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:14:22.192Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:14:22.195Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:14:24.771Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:14:24.772Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:14:24.774Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:14:30.710Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:14:30.712Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:14:30.714Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:14:32.188Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:14:32.189Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:14:32.192Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:14:37.460Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:14:37.461Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:14:37.464Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:14:40.410Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:14:40.411Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:14:40.413Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:14:42.702Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:14:42.703Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:14:42.707Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:14:45.951Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:14:45.953Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:14:45.955Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:14:48.690Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:14:48.691Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:14:48.693Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:14:51.333Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:14:51.334Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:14:51.336Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:14:52.633Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:14:52.634Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:14:52.637Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:15:01.291Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:15:01.292Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:15:01.294Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:15:03.898Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:15:03.899Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:15:03.902Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:18:05.721Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:18:05.722Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:18:05.725Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:18:08.529Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:18:08.530Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:18:08.532Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:18:18.214Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:18:18.216Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:18:18.218Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:18:19.525Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:18:19.526Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:18:19.529Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:18:22.141Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:18:22.142Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:18:22.144Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:18:23.195Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:18:23.197Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:18:23.199Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:18:28.250Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:18:28.251Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:18:28.253Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:18:29.922Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:18:29.923Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:18:29.926Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:18:34.775Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:18:34.776Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:18:34.779Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:18:36.688Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:18:36.689Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:18:36.692Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:18:38.854Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:18:38.855Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:18:38.857Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:18:44.012Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:18:44.013Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:18:44.016Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:18:50.486Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:18:50.487Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:18:50.489Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:19:04.807Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:19:04.809Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:19:04.811Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:19:15.200Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:19:15.201Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:19:15.203Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:19:34.504Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:19:34.505Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:19:34.508Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:19:39.804Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:19:39.805Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:19:39.807Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:19:41.757Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:19:41.758Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:19:41.760Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:19:47.488Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:19:47.489Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:19:47.492Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:19:50.525Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:19:50.526Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:19:50.529Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:20:27.176Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:20:27.177Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:20:27.180Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:20:29.983Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:20:29.984Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:20:29.987Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:20:31.972Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:20:31.973Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:20:31.975Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:20:34.561Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:20:34.564Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:20:34.567Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:20:36.836Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:20:36.837Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:20:36.840Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:20:39.123Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:20:39.124Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:20:39.128Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:26:57.224Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:26:57.225Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:26:57.227Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:27:00.831Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:27:00.832Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:27:00.835Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:27:23.527Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:27:23.528Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:27:23.531Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:27:27.043Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:27:27.044Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:27:27.046Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:27:28.944Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:27:28.945Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:27:28.948Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:27:30.452Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:27:30.453Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:27:30.455Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:27:33.223Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:27:33.224Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:27:33.227Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:27:44.832Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:27:44.834Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:27:44.837Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:27:50.592Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:27:50.593Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:27:50.595Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:27:53.185Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:27:53.186Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:27:53.188Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:28:59.029Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:28:59.030Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:28:59.034Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:29:12.798Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:29:12.799Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:29:12.802Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:29:15.289Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:29:15.292Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:29:15.296Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:29:17.028Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:29:17.031Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:29:17.034Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:29:19.549Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:29:19.550Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:29:19.552Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:29:21.352Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:29:21.353Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:29:21.356Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:29:23.359Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:29:23.360Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:29:23.362Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:29:27.284Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:29:27.285Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:29:27.287Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:29:41.090Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:29:41.092Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:29:41.095Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:29:42.997Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:29:42.998Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:29:43.002Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:29:44.054Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:29:44.055Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:29:44.058Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:29:45.426Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:29:45.427Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:29:45.430Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:29:46.786Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:29:46.787Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:29:46.789Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:29:57.092Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:29:57.094Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:29:57.096Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:29:58.589Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:29:58.590Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:29:58.592Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:29:59.531Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:29:59.532Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:29:59.535Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:30:00.740Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:30:00.741Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:30:00.744Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:30:04.013Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:30:04.014Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:30:04.017Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:30:07.104Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:30:07.107Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:30:07.112Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:30:11.663Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:30:11.664Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:30:11.666Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:30:47.504Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:30:47.505Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:30:47.507Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:30:51.299Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:30:51.300Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:30:51.302Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:30:53.176Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:30:53.177Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:30:53.179Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:30:59.711Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:30:59.712Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:30:59.716Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:31:03.049Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:31:03.050Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:31:03.052Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:31:05.417Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:31:05.418Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:31:05.421Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:32:43.837Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:32:43.839Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:32:43.841Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:32:46.582Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:32:46.583Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:32:46.585Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:33:02.073Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:33:02.074Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:33:02.077Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:33:03.416Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:33:03.417Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:33:03.420Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:33:08.327Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:33:08.328Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:33:08.331Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:33:09.665Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:33:09.666Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:33:09.669Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:33:12.937Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:33:12.938Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:33:12.940Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:33:15.297Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:33:15.299Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:33:15.302Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:33:16.973Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:33:16.974Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:33:16.977Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:33:19.759Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:33:19.760Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:33:19.762Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:33:21.819Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:33:21.820Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:33:21.825Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:33:24.051Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:33:24.052Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:33:24.054Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:33:26.066Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:33:26.067Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:33:26.069Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:33:33.687Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:33:33.688Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:33:33.691Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:33:35.239Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:33:35.240Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:33:35.242Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:33:36.919Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:33:36.921Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:33:36.923Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:33:38.054Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:33:38.055Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:33:38.057Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:33:46.322Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:33:46.323Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:33:46.325Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:33:49.313Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:33:49.315Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:33:49.317Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:33:52.758Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:33:52.760Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:33:52.763Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:33:54.165Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:33:54.166Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:33:54.169Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:33:55.827Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:33:55.829Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:33:55.834Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:33:59.225Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:33:59.226Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:33:59.228Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:34:06.745Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:34:06.747Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:34:06.749Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:34:11.821Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:34:11.823Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:34:11.825Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:34:13.154Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:34:13.155Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:34:13.159Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:34:16.309Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:34:16.310Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:34:16.312Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:34:22.252Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:34:22.254Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:34:22.256Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:34:27.501Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:34:27.502Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:34:27.505Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:34:32.013Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:34:32.014Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:34:32.017Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:34:41.144Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:34:41.146Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:34:41.148Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:34:47.927Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:34:47.928Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:34:47.931Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:34:49.613Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:34:49.615Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:34:49.617Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:34:52.177Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:34:52.178Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:34:52.181Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:34:57.286Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:34:57.287Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:34:57.290Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:34:59.873Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:34:59.875Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:34:59.877Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:35:03.814Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:35:03.816Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:35:03.819Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:35:05.353Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:35:05.355Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:35:05.360Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:35:07.847Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:35:07.849Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:35:07.853Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:35:10.613Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:35:10.614Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:35:10.617Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:36:38.176Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:36:38.177Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:36:38.180Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:36:39.148Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:36:39.149Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:36:39.151Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:36:41.035Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:36:41.036Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:36:41.038Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:36:43.134Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:36:43.135Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:36:43.137Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:36:46.225Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:36:46.226Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:36:46.228Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:36:49.628Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:36:49.629Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:36:49.631Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:36:50.780Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:36:50.781Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:36:50.784Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:37:17.070Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:37:17.071Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:37:17.074Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:37:18.375Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:37:18.376Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:37:18.379Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:37:30.703Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:37:30.704Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:37:30.707Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:37:45.954Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:37:45.956Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:37:45.958Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:37:47.253Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:37:47.255Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:37:47.258Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:37:51.880Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:37:51.882Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:37:51.885Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:37:56.164Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:37:56.165Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:37:56.168Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:37:58.122Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:37:58.124Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:37:58.126Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:38:00.796Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:38:00.797Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:38:00.799Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:38:05.992Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:38:05.993Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:38:05.995Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:38:09.068Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:38:09.070Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:38:09.072Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:38:11.126Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:38:11.127Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:38:11.130Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:38:12.475Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:38:12.477Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:38:12.479Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:38:15.725Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:38:15.726Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:38:15.729Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:38:21.657Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:38:21.658Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:38:21.661Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:38:23.042Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:38:23.043Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:38:23.046Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:38:27.887Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:38:27.890Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:38:27.894Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:38:32.444Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:38:32.445Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:38:32.447Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:38:39.082Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:38:39.084Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:38:39.086Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:38:45.106Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:38:45.107Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:38:45.110Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:57:48.145Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:57:48.146Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:57:48.149Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:57:54.447Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:57:54.448Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:57:54.451Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:57:55.895Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:57:55.896Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:57:55.898Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:57:58.533Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:57:58.534Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:57:58.537Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:57:59.913Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:57:59.914Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:57:59.916Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:58:01.335Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:58:01.336Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:58:01.338Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T09:58:15.338Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T09:58:15.340Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T09:58:15.342Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:07:29.200Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:07:29.201Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:07:29.203Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:07:33.798Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:07:33.799Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:07:33.801Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:07:36.938Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:07:36.939Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:07:36.942Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:07:43.866Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:07:43.867Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:07:43.870Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:07:49.233Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:07:49.234Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:07:49.237Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:07:51.699Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:07:51.700Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:07:51.703Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:07:55.347Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:07:55.348Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:07:55.350Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:07:58.102Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:07:58.103Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:07:58.106Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:07:59.562Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:07:59.563Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:07:59.565Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:08:05.698Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:08:05.699Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:08:05.701Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:08:12.249Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:08:12.250Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:08:12.252Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:08:14.312Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:08:14.313Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:08:14.315Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:08:15.582Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:08:15.583Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:08:15.587Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:08:18.979Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:08:18.980Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:08:18.983Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:08:20.943Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:08:20.944Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:08:20.953Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:08:22.388Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:08:22.389Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:08:22.392Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:08:25.224Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:08:25.225Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:08:25.229Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:08:27.814Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:08:27.815Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:08:27.817Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:08:28.953Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:08:28.954Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:08:28.956Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:08:30.086Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:08:30.087Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:08:30.090Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:08:31.487Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:08:31.488Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:08:31.491Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:08:33.591Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:08:33.592Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:08:33.595Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:08:37.244Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:08:37.245Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:08:37.248Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:08:39.496Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:08:39.497Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:08:39.499Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:08:42.460Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:08:42.461Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:08:42.464Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:08:44.679Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:08:44.680Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:08:44.684Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:08:46.765Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:08:46.766Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:08:46.769Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:08:52.020Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:08:52.021Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:08:52.024Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:08:53.984Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:08:53.985Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:08:53.987Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:09:15.148Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:09:15.149Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:09:15.152Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:09:25.219Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:09:25.220Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:09:25.225Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:09:27.436Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:09:27.437Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:09:27.439Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:09:44.258Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:09:44.260Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:09:44.262Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:09:45.686Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:09:45.687Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:09:45.690Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:09:49.147Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:09:49.148Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:09:49.151Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:09:50.619Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:09:50.620Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:09:50.622Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:09:52.513Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:09:52.514Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:09:52.518Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:09:54.470Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:09:54.472Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:09:54.475Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:09:55.652Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:09:55.653Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:09:55.656Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:10:28.863Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:10:28.864Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:10:28.867Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:10:34.649Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:10:34.650Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:10:34.653Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:10:37.631Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:10:37.632Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:10:37.635Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:10:40.702Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:10:40.703Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:10:40.705Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:10:50.312Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:10:50.313Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:10:50.315Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:10:53.471Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:10:53.472Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:10:53.474Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:10:56.829Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:10:56.830Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:10:56.832Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:10:59.354Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:10:59.355Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:10:59.358Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:11:00.572Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:11:00.573Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:11:00.576Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:11:05.221Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:11:05.222Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:11:05.225Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:11:09.656Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:11:09.657Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:11:09.659Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:11:11.269Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:11:11.271Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:11:11.273Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:11:12.353Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:11:12.354Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:11:12.356Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:11:13.891Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:11:13.892Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:11:13.896Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:11:15.664Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:11:15.665Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:11:15.668Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:11:20.486Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:11:20.487Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:11:20.490Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:11:21.835Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:11:21.836Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:11:21.839Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:11:26.485Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:11:26.486Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:11:26.489Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:11:30.166Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:11:30.167Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:11:30.170Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:11:34.187Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:11:34.188Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:11:34.190Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:11:36.228Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:11:36.229Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:11:36.231Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:11:39.265Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:11:39.266Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:11:39.269Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:11:40.635Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:11:40.636Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:11:40.639Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:11:43.297Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:11:43.298Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:11:43.300Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:11:45.122Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:11:45.123Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:11:45.125Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:11:51.468Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:11:51.469Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:11:51.471Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:11:53.601Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:11:53.602Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:11:53.606Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:11:55.130Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:11:55.131Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:11:55.134Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:11:56.652Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:11:56.654Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:11:56.657Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:12:06.025Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:12:06.026Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:12:06.028Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:12:11.224Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:12:11.225Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:12:11.228Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:12:16.792Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:12:16.793Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:12:16.796Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:12:43.601Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:12:43.602Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:12:43.605Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:13:42.919Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:13:42.920Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:13:42.924Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:13:48.201Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:13:48.202Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:13:48.204Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:13:51.406Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:13:51.407Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:13:51.409Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:13:54.705Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:13:54.707Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:13:54.709Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:13:57.090Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:13:57.091Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:13:57.093Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:13:58.844Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:13:58.846Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:13:58.849Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:14:00.349Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:14:00.350Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:14:00.353Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:14:01.628Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:14:01.629Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:14:01.632Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:14:03.747Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:14:03.748Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:14:03.752Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:14:05.284Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:14:05.285Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:14:05.287Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:14:07.647Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:14:07.648Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:14:07.651Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:14:10.712Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:14:10.713Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:14:10.715Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:14:13.125Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:14:13.127Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:14:13.129Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:14:15.110Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:14:15.111Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:14:15.115Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:14:17.683Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:14:17.684Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:14:17.687Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:14:18.942Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:14:18.943Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:14:18.946Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:14:20.937Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:14:20.937Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:14:20.940Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:14:26.721Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:14:26.722Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:14:26.724Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:14:29.961Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:14:29.962Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:14:29.965Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:14:47.398Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:14:47.399Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:14:47.401Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:15:13.670Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:15:13.671Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:15:13.674Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:15:22.057Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:15:22.058Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:15:22.061Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:15:22.964Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:15:22.965Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:15:22.968Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:15:26.397Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:15:26.399Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:15:26.401Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:15:32.243Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:15:32.245Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:15:32.247Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:15:35.832Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:15:35.834Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:15:35.836Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:15:39.245Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:15:39.246Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:15:39.249Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:15:41.024Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:15:41.025Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:15:41.028Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:15:43.402Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:15:43.403Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:15:43.406Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:15:45.914Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:15:45.915Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:15:45.917Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:15:49.184Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:15:49.186Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:15:49.190Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:15:50.822Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:15:50.823Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:15:50.825Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:15:53.804Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:15:53.805Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:15:53.807Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:16:01.223Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:16:01.225Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:16:01.227Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:16:05.187Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:16:05.188Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:16:05.190Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:16:53.965Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:16:53.966Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:16:53.969Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:16:57.327Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:16:57.328Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:16:57.333Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:17:00.006Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:17:00.008Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:17:00.011Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:17:02.010Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:17:02.011Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:17:02.014Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:17:04.542Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:17:04.543Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:17:04.545Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T10:17:10.224Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T10:17:10.226Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T10:17:10.229Z"}
+{"level":"info","message":"Database conected succesfully.","timestamp":"2026-04-19T16:53:37.257Z"}
+{"level":"info","message":"Tables synced successfully.","timestamp":"2026-04-19T16:53:37.258Z"}
+{"level":"info","message":"Server is runnung on port http://localhost:8080","timestamp":"2026-04-19T16:53:37.262Z"}

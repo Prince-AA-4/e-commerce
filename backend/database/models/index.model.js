@@ -6,31 +6,107 @@ import CartItem from "./cartItem.model.js";
 import Order from "./order.model.js";
 import OrderItem from "./orderItem.model.js";
 
-
-
 //Associations
-Cart.hasMany(CartItem, { foreignKey: "cartId" });
-CartItem.belongsTo(Cart, { foreignKey: "cartId" });
+Cart.hasMany(CartItem, {
+  foreignKey: "cartId",
+  as: "cartItems",
+  onDelete: "CASCADE",
+  onUpdate: "CASCADE",
+});
+CartItem.belongsTo(Cart, {
+  foreignKey: "cartId",
+  as: "cart",
+  onDelete: "CASCADE",
+  onUpdate: "CASCADE",
+});
 
-Item.hasMany(CartItem, { foreignKey: "itemId" });
-CartItem.belongsTo(Item, { foreignKey: "itemId" });
+Item.hasMany(CartItem, {
+  foreignKey: "itemId",
+  as: "cartItems",
+  onDelete: "CASCADE",
+  onUpdate: "CASCADE",
+});
+CartItem.belongsTo(Item, {
+  foreignKey: "itemId",
+  as: "item",
+  onDelete: "CASCADE",
+  onUpdate: "CASCADE",
+});
 
-Cart.belongsTo(User, { foreignKey: "userId" });
-User.hasOne(Cart, { foreignKey: "userId" });
+Cart.belongsTo(User, {
+  foreignKey: "userId",
+  as: "user",
+  onDelete: "CASCADE",
+  onUpdate: "CASCADE",
+});
+User.hasOne(Cart, {
+  foreignKey: "userId",
+  as: "cart",
+  onDelete: "CASCADE",
+  onUpdate: "CASCADE",
+});
 
-Order.hasMany(OrderItem, { foreignKey: "orderId" });
-OrderItem.belongsTo(Order, { foreignKey: "orderId" });
+Order.hasMany(OrderItem, {
+  foreignKey: "orderId",
+  as: "orderItems",
+  onDelete: "CASCADE",
+  onUpdate: "CASCADE",
+});
+OrderItem.belongsTo(Order, {
+  foreignKey: "orderId",
+  as: "order",
+  onDelete: "CASCADE",
+  onUpdate: "CASCADE",
+});
 
-Item.hasMany(OrderItem, { foreignKey: "itemId" });
-OrderItem.belongsTo(Item, { foreignKey: "itemId" });
+Item.hasMany(OrderItem, {
+  foreignKey: "itemId",
+  as: "orderItems",
+  onDelete: "CASCADE",
+  onUpdate: "CASCADE",
+});
+OrderItem.belongsTo(Item, {
+  foreignKey: "itemId",
+  as: "item",
+  onDelete: "CASCADE",
+  onUpdate: "CASCADE",
+});
 
+User.hasMany(Order, {
+  foreignKey: "buyerId",
+  as: "orders",
+  onDelete: "CASCADE",
+  onUpdate: "CASCADE",
+});
+Order.belongsTo(User, {
+  foreignKey: "buyerId",
+  as: "buyer",
+  onDelete: "CASCADE",
+  onUpdate: "CASCADE",
+});
 
-User.hasMany(Order, { foreignKey: "buyerId" });
-Order.belongsTo(User, { foreignKey: "buyerId" });
+User.hasMany(Item, {
+  foreignKey: "sellerId",
+  as: "items",
+  onDelete: "CASCADE",
+  onUpdate: "CASCADE",
+});
+Item.belongsTo(User, {
+  foreignKey: "sellerId",
+  as: "seller",
+  onDelete: "CASCADE",
+  onUpdate: "CASCADE",
+});
 
-User.hasMany(Item, { foreignKey: "sellerId" });
-Item.belongsTo(User, { foreignKey: "sellerId" });
-
-
-User.hasMany(Notification, { foreignKey: "userId" });
-Notification.belongsTo(User, { foreignKey: "userId" });
+User.hasMany(Notification, {
+  foreignKey: "userId",
+  as: "notifications",
+  onDelete: "CASCADE",
+  onUpdate: "CASCADE",
+});
+Notification.belongsTo(User, {
+  foreignKey: "userId",
+  as: "user",
+  onDelete: "CASCADE",
+  onUpdate: "CASCADE",
+});

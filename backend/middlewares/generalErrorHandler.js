@@ -1,10 +1,11 @@
 import { ValidationError } from "sequelize";
+import logger from "../utils/logger.js";
 
 export const globalErrorHandler = (err, req, res, next) => {
     
     // Log error for debugging in development only
     if (process.env.NODE_ENV === "development") {
-        console.error(err);
+        logger.error(err);
     }
 
     // Default error values
